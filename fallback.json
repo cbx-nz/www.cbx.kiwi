@@ -1,0 +1,6 @@
+{
+  "en": {
+    "home": { "title": "Welcome", "hero": "Built with Express & EJS" },
+    "about": { "title": "About Us", "hero": "Our Story" }
+  }
+}
