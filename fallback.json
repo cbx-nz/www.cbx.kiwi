@@ -1,13 +1,14 @@
 {
   "en": {
     "root": {
-      "announcement": false,
+      "announcement": true,
       "annMessage": "No Warning Message",
-      "annColor": "#ff0000"
+      "annColor": "green",
+      "annSecondary": "Warning"
     },
     "home": { 
-      "title": "Welcome", 
-      "hero": "Built with Express & EJS" 
+      "title": "Welcome to cb𝑥", 
+      "hero": "cb𝑥" 
     },
     "about": { 
       "title": "About Us", 

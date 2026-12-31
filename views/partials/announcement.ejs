@@ -1,0 +1,9 @@
+<% if (root.announcement) { %>
+        <div class="announcement" style="background-color: <%= root.annColor %>;">
+            <p class="left"><%= root.annSecondary %></p>
+            <p><%= root.annMessage %></p>
+            <button type="button" class="exit-btn" aria-label="Close" onclick="this.closest('.announcement').style.display='none'">
+                <span aria-hidden="true">&times;</span>
+            </button>
+        </div>
+    <% } %>
