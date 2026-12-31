@@ -3,8 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <title><%= t.title %></title>
+  <link rel="stylesheet" href="/css/index.css">
 </head>
 <body>
-  <h1><%= t.hero %></h1>
+  <%- include('partials/header') %>
+  <main>
+    <h1><%= t.hero %></h1>
+  </main>
 </body>
 </html>

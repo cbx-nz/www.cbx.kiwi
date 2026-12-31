@@ -1,6 +1,21 @@
 {
   "en": {
-    "home": { "title": "Welcome", "hero": "Built with Express & EJS" },
-    "about": { "title": "About Us", "hero": "Our Story" }
+    "root": {
+      "announcement": false,
+      "annMessage": "No Warning Message",
+      "annColor": "#ff0000"
+    },
+    "home": { 
+      "title": "Welcome", 
+      "hero": "Built with Express & EJS" 
+    },
+    "about": { 
+      "title": "About Us", 
+      "hero": "Our Story" 
+    },
+    "contact": { 
+      "title": "Contact Us", 
+      "hero": "Get in Touch" 
+    }
   }
 }
