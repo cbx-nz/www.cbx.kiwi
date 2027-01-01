@@ -2,15 +2,17 @@
 <html lang="<%= lang %>">
 <head>
   <meta charset="UTF-8">
-  <title><%= t.title %></title>
+  <title><%= t.title %> | <%= root.siteName %></title>
   <link rel="stylesheet" href="/css/index.css">
   <link rel="icon" href="/img/g-favicon-t.png" type="image/png">
 </head>
 <body>
   <%- include('partials/announcement') %>
+  <div class="hero-wrapper" style="--bg-image: url('<%= root.heroImage %>');">
   <%- include('partials/header') %>
 <main>
-  <%- include('partials/comingsoon') %>
+  <%- include('partials/hero') %>
 </main>
+</div>
 </body>
 </html>

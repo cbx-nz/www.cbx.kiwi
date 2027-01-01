@@ -1,3 +1,10 @@
+@font-face {
+    font-family: 'Outfit-Regular';
+    src: url('/fonts/Outfit/Outfit-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
 html, body {
     margin: 0;
     padding: 0;
@@ -11,6 +18,7 @@ html, body {
     padding: 0 2rem;
     color: #ffffff;
     font-weight: bold;
+    font-family: 'Outfit-Regular', sans-serif;
 }
 
 .announcement .left {
@@ -33,11 +41,34 @@ html, body {
   color: rgb(192, 192, 192);
 }
 
+.hero-wrapper {
+    position: relative;
+    overflow: hidden;
+    color:white;
+}
+
+.hero-wrapper::before {
+    content: "";
+    position: absolute;
+    inset: -20px;
+    background-image: var(--bg-image);
+    background-size: cover;
+    background-position: center;
+    filter: blur(16px);
+    z-index: 1;
+}
+
+header, .fullbreakbar, .hero-partial {
+    position:relative;
+    z-index: 2;
+}
+
 header {
 display: grid;
 align-items: center;
 grid-template-columns: 1fr auto 1fr;
 padding: 1rem 2rem;
+font-family:'Outfit-Regular', sans-serif;
 }
 
 .brand-logo {
@@ -48,12 +79,18 @@ padding: 1rem 2rem;
     height:40px;
     width:auto;
     display:block;
+    transition: transform 0.5s ease;
+}
+
+.logo:hover {
+    transform: scale(1.25);
 }
 
 .title {
     margin:0;
     font-size: 1.5rem;
     text-align: center;
+    font-family:'Outfit-Regular', sans-serif;
 }
 
 .nav {
@@ -76,7 +113,7 @@ padding: 1rem 2rem;
 .fullbreakbar {
     width: 100%;
     height: 1px;
-    background-color: #ccc;
+    background-color: rgba(255, 255, 255, 0.3);
     margin: 0;
 }
 
@@ -87,4 +124,45 @@ padding: 1rem 2rem;
   padding: 20px;
   box-sizing: border-box;
   flex-direction: column;
+}
+
+.hero-partial {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 600px;
+    min-width: 100%;
+}
+
+.hero-partial .herotext {
+    text-align: center;
+}
+
+.a-button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #007bff62;
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.about-partial {
+  min-height: 600px; 
+  width: 100%;
+  box-sizing: border-box; 
+  display: flex;
+  padding: 2rem;
+  align-items: stretch;
+  justify-content: center;
+}
+
+.abouttext {
+  width: 100%;
+  box-sizing: border-box;
+  background-color: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  padding: 1.5rem 2rem;
+  border-radius: 10px;
 }

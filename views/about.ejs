@@ -2,14 +2,16 @@
 <html lang="<%= lang %>">
 <head>
   <meta charset="UTF-8">
-  <title><%= t.title %></title>
+  <title><%= t.title %> | <%= root.siteName %></title>
   <link rel="stylesheet" href="/css/index.css">
 </head>
 <body>
   <%- include('partials/announcement') %>
+  <div class="hero-wrapper" style="background: #261911; background: linear-gradient(67deg,rgba(38, 25, 17, 1) 0%, rgba(189, 85, 29, 1) 21%, rgba(222, 98, 31, 1) 48%, rgba(227, 235, 21, 1) 100%);">
   <%- include('partials/header') %>
 <main>
-  <%- include('partials/comingsoon') %>
+  <%- include('partials/about') %>
 </main>
+</div>
 </body>
 </html>

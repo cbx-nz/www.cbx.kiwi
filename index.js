@@ -6,7 +6,7 @@ import fallbackCopy from './fallback.json' with { type: 'json' };
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const app = express();
-const useFallbackConfig = true;
+const useFallbackConfig = false;
 const configCacheTtlMs = 60_000;
 const configCache = new Map();
 const pendingConfigReads = new Map();

@@ -1,18 +1,20 @@
 {
   "en": {
     "root": {
-      "announcement": true,
-      "annMessage": "No Warning Message",
+      "announcement": false,
+      "annMessage": "Welcome to the grand opening!",
       "annColor": "green",
-      "annSecondary": "Warning"
+      "annSecondary": "Announcement",
+      "siteName": "cb𝑥.kiwi",
+      "heroImage": "/img/hero.jpg"
     },
     "home": { 
       "title": "Welcome to cb𝑥", 
-      "hero": "cb𝑥" 
+      "hero": "Welcome to my site." 
     },
     "about": { 
-      "title": "About Us", 
-      "hero": "Our Story" 
+      "title": "About", 
+      "hero": "About" 
     },
     "contact": { 
       "title": "Contact Us", 
