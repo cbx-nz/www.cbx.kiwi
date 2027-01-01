@@ -12,13 +12,20 @@
       "title": "Welcome to cb𝑥", 
       "hero": "Welcome to my site." 
     },
-    "about": { 
-      "title": "About", 
-      "hero": "About" 
-    },
     "contact": { 
       "title": "Contact Us", 
       "hero": "Get in Touch" 
+    },
+    "blog": {
+      "title": "Blog",
+      "hero": "Latest Blog Posts"
+    }
+  },
+  "r": {
+    "yt-roadmap": {
+      "title": "Youtube Roadmap",
+      "link": "https://docs.google.com/document/d/1omNP21PbRWC6_mgvs-mQmsazoh6bN4cvvNM-3LwSUek/edit?usp=sharing",
+      "linkTitle": "Google Docs: Youtube Roadmap"
     }
   }
 }

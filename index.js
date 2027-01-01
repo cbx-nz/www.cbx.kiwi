@@ -61,14 +61,30 @@ app.use(async (req, res, next) => {
 });
 
 app.get('/{:lang}{/:page}', (req, res) => {
-  const page =
-    req.params.page ||
-    (res.locals.langData[req.params.lang] ? req.params.lang : 'home');
+  const isRedirectPage = req.params.lang === 'r';
+  const page = isRedirectPage
+    ? req.params.page
+    : req.params.page ||
+      (res.locals.langData[req.params.lang] ? req.params.lang : 'home');
   const t = res.locals.langData[page];
 
   if (!t) return res.status(404).send('Page not found');
 
-  res.render(page, { t, lang: res.locals.lang });
+  if (isRedirectPage) {
+    try {
+      const destination = new URL(t.url);
+      if (!['http:', 'https:'].includes(destination.protocol)) {
+        return res.status(500).send('Invalid redirect destination');
+      }
+    } catch {
+      return res.status(500).send('Invalid redirect destination');
+    }
+  }
+
+  res.render(isRedirectPage ? 'r' : page, {
+    t,
+    lang: isRedirectPage ? 'en' : res.locals.lang,
+  });
 });
 
 export default app;
